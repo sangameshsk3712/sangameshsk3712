@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Sangamesh 👋
 
-<!--
-**sangameshsk3712/sangameshsk3712** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring AI & Robotics Engineer** building ultra-low-cost Edge-AI systems, autonomous robotics frameworks, computational biology tools, and full-stack business automation platforms.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Engineering Projects
+
+#### 🌍 [Aero-Shield AI Seismic Forecasting](https://github.com/sangameshsk3712/Aero-Shield-AI-Seismic-Forecasting)
+* **Focus:** Subterranean landslide early-warning matrix engineered under a strict **₹10,000 budget constraint**.
+* **Tech:** Python, Localized Distributed Signal Processing, Fast Fourier Transform (FFT) seismic analytics.
+
+#### 🧬 [OncoGraph-X](https://github.com/sangameshsk3712/oncograph-x)
+* **Focus:** Computational biology and oncology modeling platform designed to analyze real-world biological dynamics.
+* **Tech:** TypeScript, Interactive Data Visualization.
+
+#### 👁️ [Neuro Gaze](https://github.com/sangameshsk3712/neuro_gaze.py) & [Omni-Kernel Distributed AI Layer](https://github.com/sangameshsk3712/Omni-Kernel-Distributed-AI-Layer)
+* **Focus:** Multi-modal distributed Edge-AI assistive navigation and operating system layer running over local **IPv4 UDP sockets**.
+* **Tech:** Python, YOLOv8, MediaPipe Face Mesh (468 facial landmarks & sub-pixel iris mapping).
+
+#### 🤖 [Autonomous AI Tracking Rover](https://github.com/sangameshsk3712/-Autonomous-AI-Tracking-Rover.) & [Iris Elite Master](https://github.com/sangameshsk3712/iris_elite_master.py)
+* **Focus:** Domestic service and object-tracking robotics architectures built under strict low-cost hardware constraints.
+* **Tech:** Python, OpenCV (HSV color-space pixel-masking, adaptive ROI filtering), Distributed UDP Networking.
+
+#### 💼 [Local Business AI Suite](https://github.com/sangameshsk3712/LOCAL-BUSINESS-AI-SUITE)
+* **Focus:** Full-stack AI growth and operations platform featuring Geo-Grid SEO audits, WhatsApp automation, Smart CRM, and audio transcription.
+* **Tech:** TypeScript, React, Express, Google Gemini API, PWA / Google Play TWA.
+
+---
+
+### 🛠️ Core Tech Stack
+* **Languages:** Python, TypeScript, JavaScript
+* **AI & Computer Vision:** YOLOv8, MediaPipe, OpenCV, Google GenAI SDK, Signal Processing (FFT)
+* **Robotics & Edge Systems:** Distributed IPv4 UDP Socket Architectures, Hardware-Constrained Embedded AI
+* **Web & App Development:** React, Express, Progressive Web Apps (PWA)
+
+---
+
+### 📊 GitHub Activity
+![Sangamesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sangameshsk3712&show_icons=true&theme=tokyonight)
