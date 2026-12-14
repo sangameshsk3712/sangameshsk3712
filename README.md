@@ -1,44 +1,29 @@
 # Hi, I'm Sangamesh 👋
 
-**Aspiring AI & Robotics Engineer** building ultra-low-cost Edge-AI systems, autonomous robotics frameworks, computational biology tools, and full-stack business automation platforms.
+Aspiring AI and robotics engineer exploring low-cost edge systems, computational biology, environmental technology, and full-stack software.
 
----
+## Featured projects
 
-### 🚀 Featured Engineering Projects
+### 1. [EdgeAssist-Robotics](https://github.com/sangameshsk3712/EdgeAssist-Robotics) — Assistive robotics prototype
+A consolidation of caregiver-tracking and eye-gaze experiments. The current starter is observation-only, loopback UDP telemetry; it has no wheelchair/actuator control and is not clinically or safety validated.
 
-#### 🌍 [Aero-Shield AI Seismic Forecasting](https://github.com/sangameshsk3712/Aero-Shield-AI-Seismic-Forecasting)
-* **Focus:** Subterranean landslide early-warning matrix engineered under a strict **₹10,000 budget constraint**.
-* **Tech:** Python, Localized Distributed Signal Processing, Fast Fourier Transform (FFT) seismic analytics.
+### 2. [OncoGraph-X](https://github.com/sangameshsk3712/oncograph-x) — Computational oncology
+Full-stack oncology decision-support prototype with federated-learning visualizations. Benchmark values shown in the demo are simulated/illustrative, not empirical or clinically validated.
 
-#### 🧬 [OncoGraph-X](https://github.com/sangameshsk3712/oncograph-x)
-* **Focus:** Computational biology and oncology modeling platform designed to analyze real-world biological dynamics.
-* **Tech:** TypeScript, Interactive Data Visualization.
+### 3. [Aero-Shield AI Seismic Forecasting](https://github.com/sangameshsk3712/Aero-Shield-AI-Seismic-Forecasting) — Engineering and environmental technology
+Low-cost distributed seismic-sensing and SciPy FFT signal-processing prototype exploring 1–5 Hz landslide precursor analysis. The budget is a design target; the system is not validated for public early-warning use.
 
-#### 👁️### 👁️ [Neuro Gaze](https://github.com/sangameshsk3712/neuro_gaze) & [Omni-Kernel Distributed AI Layer](https://github.com/sangameshsk3712/Omni-Kernel-Distributed-AI-Layer)
-* **Focus:** Multi-modal distributed Edge-AI assistive navigation and operating system layer running over local **IPv4 UDP sockets**.
-* **Tech:** Python, YOLOv8, MediaPipe Face Mesh (468 facial landmarks & sub-pixel iris mapping).
+### 4. [EcoMutate-X](https://github.com/sangameshsk3712/ecomutate-x) — Environmental sustainability
+Environmental toxicology and bioremediation scenario simulator. Mutational-signature, benchmark, and carbon-accounting outputs are modeled/demo values, not measured outcomes.
 
-#### 🤖 ### 🤖 [Autonomous AI Tracking Rover](https://github.com/sangameshsk3712/Autonomous-ai-tracking-rover) & [Iris Elite Master](https://github.com/sangameshsk3712/iris_elite_master.py)
-* **Focus:** Domestic service and object-tracking robotics architectures built under strict low-cost hardware constraints.
-* **Tech:** Python, OpenCV (HSV color-space pixel-masking, adaptive ROI filtering), Distributed UDP Networking.
+### 5. [Local Business AI Suite](https://github.com/sangameshsk3712/LOCAL-BUSINESS-AI-SUITE) — Full-stack software engineering
+React, TypeScript, Express, and Android TWA business-workflow prototype. See its **Important limitations** section before production or sensitive-data use.
 
-#### 💼 [Local Business AI Suite](https://github.com/sangameshsk3712/LOCAL-BUSINESS-AI-SUITE)
-* **Focus:** Full-stack AI growth and operations platform featuring Geo-Grid SEO audits, WhatsApp automation, Smart CRM, and audio transcription.
-* **Tech:** TypeScript, React, Express, Google Gemini API, PWA / Google Play TWA.
+## Technologies
 
----
+Python · TypeScript · JavaScript · React · Express · OpenCV · YOLO · MediaPipe · SciPy · Android TWA
 
-### 🛠️ Core Tech Stack
-* **Languages:** Python, TypeScript, JavaScript
-* **AI & Computer Vision:** YOLOv8, MediaPipe, OpenCV, Google GenAI SDK, Signal Processing (FFT)
-* **Robotics & Edge Systems:** Distributed IPv4 UDP Socket Architectures, Hardware-Constrained Embedded AI
-* **Web & App Development:** React, Express, Progressive Web Apps (PWA)
+## Demos
 
----
-
-### 📊 GitHub Activity
-![Sangamesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sangameshsk3712&show_icons=true&theme=tokyonight)
-
-### 🌐 Live Interactive Demos
-* **[OncoGraph-X](https://oncograph-x-multi-modal-ai-for-tumor-mutation-res.ai.studio)** — Multi-modal AI for tumor mutation modeling
-* **[Prompt Studio](https://prompt-studio-1.ai.studio)** — AI workflow & prompt engineering studio
+- [OncoGraph-X interactive demo](https://oncograph-x-multi-modal-ai-for-tumor-mutation-res.ai.studio)
+- [Prompt Studio](https://prompt-studio-1.ai.studio)
